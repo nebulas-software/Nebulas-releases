@@ -1,0 +1,7 @@
+# Agent checkpoints and merge approval
+
+- Use a feature branch. Check the branch, staged and unstaged changes, untracked files and stashes first. Preserve concurrent work. Never discard, overwrite or publish someone else's changes as your own.
+- At each meaningful checkpoint and before handoff, review the staged diff and outgoing commits, run the relevant checks, then commit and push the intended changes. Push safe unfinished work on a draft feature branch and mark any PR as draft. Keep secrets, private data, generated output and unrelated work out of the push. If blocked, preserve the work privately and report the blocker and recovery location.
+- Verify the full local commit ID against the exact feature ref at the push destination with `git ls-remote --exit-code --refs`. Check the working tree and remaining stashes again. Report the branch or PR, verified SHA, test results, risks and any unpublished work. A local tracking ref alone cannot prove publication.
+- Use pull requests to merge into `develop` and `mainline`, including back-merges and hotfixes. Direct pushes to either release branch are prohibited. Obtain explicit owner approval of the exact candidate SHA for the target branch before merging, and separate owner approval before deploying to production or activating a release. Preserve the existing required checks and reviews.
+- Never enable automatic merge on the owner's behalf. A changed candidate needs new approval. Preserve existing branch protections. Never force-push release history.
