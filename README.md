@@ -10,7 +10,7 @@ Print Client releases use `print-client-v*` tags and include signed Windows MSI 
 
 ## Nebulas VPN
 
-VPN releases use `v*` tags and include the Windows installer.
+VPN releases use `nebulas-vpn-v*` tags and include the Windows installer.
 
 [Download Nebulas VPN releases](https://github.com/nebulas-software/Nebulas-releases/releases)
 
